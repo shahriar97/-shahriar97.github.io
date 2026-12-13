@@ -11,3 +11,41 @@ body {
     //   color: black;
     //  }
 }
+/* فونت خوانا و راست‌چین برای متن‌های فارسی */
+body, .markdown-rendered {
+    direction: rtl;
+    text-align: right;
+    line-height: 1.8;
+}
+
+/* زیباتر کردن لیست شرکت‌ها به شکل کارت‌های مدرن */
+.markdown-rendered ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 12px;
+    padding-right: 0;
+    padding-left: 0;
+    list-style: none;
+}
+
+.markdown-rendered ul li {
+    background: #1c2128;
+    border: 1px solid #30363d;
+    border-radius: 8px;
+    padding: 10px 14px;
+    text-align: center;
+    transition: all 0.2s ease-in-out;
+}
+
+.markdown-rendered ul li:hover {
+    background: #262c36;
+    border-color: #58a6ff;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.markdown-rendered ul li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #58a6ff !important;
+}
