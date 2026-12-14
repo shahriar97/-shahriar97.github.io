@@ -192,8 +192,8 @@
 
 ### پیوندهای گرافی اکوسیستم در دانشنامه (Obsidian Graph Links)
 
-- ماهیت و دسته‌بندی سازمانی: [[Semiconductor IP\|Semiconductor IP]] | [[Fabless Semiconductor Companies\|Fabless Semiconductor Companies]]
-- ذی‌نفعان، خریداران لایسنس و مشتریان: [[Apple\|Apple]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] | [[Nvidia Corporation\|Nvidia Corporation]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] | [[Samsung Electronics\|Samsung Electronics]] | [[Amazon Web Services\|Amazon Web Services]] | [[Microsoft\|Microsoft]] | [[Alphabet\|Alphabet]]
-- رقبای ساختاری و فناوری‌های جایگزین: [[RISC-V\|RISC-V]] | [[Intel Corporation\|Intel Corporation]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]] | [[SiFive\|SiFive]]
+- ماهیت و دسته‌بندی سازمانی:  Semiconductor IP | Fabless Semiconductor Companies
+- ذی‌نفعان، خریداران لایسنس و مشتریان: Apple | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/NVIDIA.md\|NVIDIA.md]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] | [[../تولید کنندگان یکپارچه(IDMs) -حافظه و .../Samsung Electronics.md\|Samsung Electronics.md]] | [[Amazon Web Services\|Amazon Web Services]] | [[Microsoft\|Microsoft]] | [[Alphabet\|Alphabet]]
+- رقبای ساختاری و فناوری‌های جایگزین: [[RISC-V\|RISC-V]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/تولید کنندگان یکپارچه(IDMs) -حافظه و .../Intel.md\|Intel.md]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]] | [[SiFive\|SiFive]]
 - شرکا و حلقه‌های زیرساختی پیاده‌سازی فیزیکی: [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]] | [[Synopsys\|Synopsys]] | [[Cadence Design Systems\|Cadence Design Systems]]
-- نهاد مادر و سهامدار کنترل‌کننده: [[SoftBank Group\|SoftBank Group]]
+- نهاد مادر و سهامدار کنترل‌کننده: SoftBank Group   
