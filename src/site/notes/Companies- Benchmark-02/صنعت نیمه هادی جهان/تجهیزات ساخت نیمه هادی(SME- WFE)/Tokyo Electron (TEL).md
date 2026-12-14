@@ -1,5 +1,5 @@
 ---
-{"dg-publish":true,"permalink":"/companies-benchmark-02/snet-nymh-hady-jhan/tjhyzat-sakht-nymh-hady-sme-wfe/tokyo-electron-tel/","dg-note-properties":{}}
+{"dg-publish":true,"permalink":"/companies-benchmark-02/snet-nymh-hady-jhan/tjhyzat-sakht-nymh-hady-sme-wfe/tokyo-electron-tel/","dgShowBacklinks":true,"dgShowLocalGraph":true,"dg-note-properties":{}}
 ---
 
 

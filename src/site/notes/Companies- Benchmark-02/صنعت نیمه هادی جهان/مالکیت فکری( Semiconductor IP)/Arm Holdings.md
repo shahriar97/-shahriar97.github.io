@@ -105,7 +105,7 @@
 
 بازار مصرف محصولات آرم تمام صنایع وابسته به سیلیکون را در بر می‌گیرد و بزرگ‌ترین مشتریان آن عبارتند از:
 - بخش پردازش ابری و سرور: شرکت [[Amazon Web Services\|Amazon Web Services]] (طراح سری چیپ‌های Graviton)، شرکت [[Microsoft\|Microsoft]] (پردازنده‌های Cobalt)، گوگل ([[Alphabet\|Alphabet]]) در چیپ‌های سرور Axion و [[Nvidia Corporation\|Nvidia Corporation]] (ابرپردازنده‌های Grace).
-- بخش موبایل و تجهیزات مصرفی: شرکت [[Apple\|Apple]] (تمام تراشه‌های سری A در آیفون و سری M در مک‌بوک)، شرکت [[Industries -04/Qualcomm\|Qualcomm]] (پلتفرم‌های Snapdragon)، شرکت [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] (چیپ‌های Dimensity) و شرکت [[Samsung Electronics\|Samsung Electronics]] (تراشه‌های Exynos).
+- بخش موبایل و تجهیزات مصرفی: شرکت [[Apple\|Apple]] (تمام تراشه‌های سری A در آیفون و سری M در مک‌بوک)، شرکت [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] (پلتفرم‌های Snapdragon)، شرکت [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] (چیپ‌های Dimensity) و شرکت [[Samsung Electronics\|Samsung Electronics]] (تراشه‌های Exynos).
 - بخش خودرو و لبه شبکه: [[Mobileye\|Mobileye]]، [[NXP Semiconductors\|NXP Semiconductors]] و [[Renesas Electronics\|Renesas Electronics]].
 
 سهم بازار در لایه‌های گوناگون:
@@ -120,7 +120,7 @@
 رقبای آرم در چند جبهه ساختاری فعالیت می‌کنند:
 - معماری متن‌باز [[RISC-V\|RISC-V]]: جدی‌ترین تهدید درازمدت برای آرم است. این معماری باز و رایگان نیازی به پرداخت هزینه مجوز یا رویالتی ندارد. شرکت‌هایی مانند SiFive، Andes Technology و کنسرسیوم‌های تحت حمایت چین و غول‌های صنعتی (کوآلکام، بوش، گوگل) بر این معماری سرمایه‌گذاری کرده‌اند تا از هزینه رویالتی و انحصار آرم فرار کنند.
 - انحصار دوگانه x86: غول‌های سنتی رایانش شامل [[Intel Corporation\|Intel Corporation]] و [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]] که بازار کامپیوترهای رومیزی و سرورهای سنتی را در دست دارند؛ هرچند راندمان مصرف انرژی آرم موقعیت x86 را به شدت متزلزل کرده است.
-- تیم‌های طراحی هسته سفارشی درون‌سازمانی (Bespoke In-House Cores): شرکت‌هایی مانند [[Apple\|Apple]] یا خرید Nuvia توسط [[Industries -04/Qualcomm\|Qualcomm]] (هسته‌های Oryon)، گرچه همچنان از مجوز معماری آرم استفاده می‌کنند، اما بخش عمده درآمد رویالتی طراحی کامل هسته را برای آرم محدود می‌سازند و چالش‌های حقوقی بر سر مجوزها پدید آورده‌اند.
+- تیم‌های طراحی هسته سفارشی درون‌سازمانی (Bespoke In-House Cores): شرکت‌هایی مانند [[Apple\|Apple]] یا خرید Nuvia توسط [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] (هسته‌های Oryon)، گرچه همچنان از مجوز معماری آرم استفاده می‌کنند، اما بخش عمده درآمد رویالتی طراحی کامل هسته را برای آرم محدود می‌سازند و چالش‌های حقوقی بر سر مجوزها پدید آورده‌اند.
 
 ---
 
@@ -191,7 +191,7 @@
 ### پیوندهای گرافی اکوسیستم در دانشنامه (Obsidian Graph Links)
 
 - ماهیت و دسته‌بندی سازمانی: [[Semiconductor IP\|Semiconductor IP]] | [[Fabless Semiconductor Companies\|Fabless Semiconductor Companies]]
-- ذی‌نفعان، خریداران لایسنس و مشتریان: [[Apple\|Apple]] | [[Industries -04/Qualcomm\|Qualcomm]] | [[Nvidia Corporation\|Nvidia Corporation]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] | [[Samsung Electronics\|Samsung Electronics]] | [[Amazon Web Services\|Amazon Web Services]] | [[Microsoft\|Microsoft]] | [[Alphabet\|Alphabet]]
+- ذی‌نفعان، خریداران لایسنس و مشتریان: [[Apple\|Apple]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] | [[Nvidia Corporation\|Nvidia Corporation]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/MediaTek\|MediaTek]] | [[Samsung Electronics\|Samsung Electronics]] | [[Amazon Web Services\|Amazon Web Services]] | [[Microsoft\|Microsoft]] | [[Alphabet\|Alphabet]]
 - رقبای ساختاری و فناوری‌های جایگزین: [[RISC-V\|RISC-V]] | [[Intel Corporation\|Intel Corporation]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]] | [[SiFive\|SiFive]]
 - شرکا و حلقه‌های زیرساختی پیاده‌سازی فیزیکی: [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]] | [[Synopsys\|Synopsys]] | [[Cadence Design Systems\|Cadence Design Systems]]
 - نهاد مادر و سهامدار کنترل‌کننده: [[SoftBank Group\|SoftBank Group]]
