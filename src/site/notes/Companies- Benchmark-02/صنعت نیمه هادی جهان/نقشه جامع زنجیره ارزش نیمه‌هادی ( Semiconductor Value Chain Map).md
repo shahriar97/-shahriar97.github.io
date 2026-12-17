@@ -5,9 +5,9 @@
 
 # نقشه جامع زنجیره ارزش نیمه‌هادی
 ```mermaid
-%%{init: {"theme":"base","themeVariables":{"background":"#ffffff","primaryColor":"#eaf2ff","primaryTextColor":"#1f2937","primaryBorderColor":"#64748b","lineColor":"#64748b","clusterBkg":"#f8fafc","clusterBorder":"#94a3b8"}}}%%
-graph TD
-subgraph IP_EDA["مالکیت فکری و ابزار طراحی"]
+%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '16px', 'primaryColor': '#ffffff', 'primaryBorderColor': '#2563eb', 'primaryTextColor': '#0f172a', 'lineColor': '#475569', 'clusterBkg': '#f1f5f9', 'clusterBorder': '#cbd5e1'}}}%%
+graph LR
+subgraph IP_EDA["مالکیت فکری و نرم‌افزار"]
 ARM["Arm Holdings"]
 SNPS["Synopsys"]
 CDNS["Cadence"]
@@ -21,7 +21,7 @@ KLAC["KLA"]
 TEL["Tokyo Electron"]
 end
 
-subgraph Materials["مواد اولیه و ویفر"]
+subgraph Materials["مواد اولیه و شیمیایی"]
 ShinEtsu["Shin-Etsu"]
 SUMCO["SUMCO"]
 end
@@ -32,7 +32,7 @@ Samsung["Samsung Foundry"]
 Intel["Intel Foundry"]
 end
 
-subgraph Packaging["بسته‌بندی پیشرفته و حافظه"]
+subgraph Packaging["بسته‌بندی و حافظه"]
 ASE["ASE Group"]
 SKHynix["SK Hynix"]
 Micron["Micron"]
@@ -47,7 +47,7 @@ MRVL["Marvell"]
 AAPL["Apple"]
 end
 
-subgraph Systems["سیستم و دیتاسنتر"]
+subgraph Systems["سیستم‌ها و ابری"]
 MSFT["Microsoft"]
 GOOGL["Google"]
 META["Meta"]
