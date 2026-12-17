@@ -5,26 +5,75 @@
 
 # نقشه جامع زنجیره ارزش نیمه‌هادی
 ```mermaid
-%%{init: {'theme': 'dark', 'themeVariables': { 'fontSize': '14px', 'primaryColor': '#1e293b', 'primaryTextColor': '#f8fafc', 'primaryBorderColor': '#38bdf8', 'lineColor': '#94a3b8', 'clusterBkg': '#0f172a', 'clusterBorder': '#334155'}}}%%
-graph LR
-subgraph upstream["۱. بالادست: ابزار، تجهیزات و مواد"]
-direction TB
-IP["طراحی و IP<br/>• Arm Holdings<br/>• Synopsys<br/>• Cadence"]
-EQ["تجهیزات و لیتوگرافی<br/>• ASML<br/>• Applied Materials<br/>• Lam Research<br/>• KLA • Tokyo Electron"]
-MAT["مواد خام و ویفر<br/>• Shin-Etsu<br/>• SUMCO"]
+%%{init: {'theme': 'dark', 'themeVariables': {'fontSize': '13px', 'primaryColor': '#1e293b', 'primaryTextColor': '#f8fafc', 'primaryBorderColor': '#38bdf8', 'lineColor': '#64748b', 'clusterBkg': '#0f172a', 'clusterBorder': '#334155'}}}%%
+graph TD
+subgraph S1["۱. مالکیت فکری و ابزار طراحی"]
+ARM["Arm Holdings"]
+SNPS["Synopsys"]
+CDNS["Cadence"]
 end
 
-subgraph midstream["۲. میان‌دست: ساخت و بسته‌بندی"]
-direction TB
-FOUNDRY["ریخته‌گری (Foundry)<br/>• TSMC<br/>• Samsung Foundry<br/>• Intel Foundry"]
-PKG["بسته‌بندی و حافظه<br/>• ASE Group<br/>• SK Hynix<br/>• Micron"]
+subgraph S2["۲. تجهیزات و مواد اولیه"]
+ASML["ASML"]
+AMAT["Applied Materials"]
+LRCX["Lam Research"]
+ShinEtsu["Shin-Etsu"]
 end
 
-subgraph downstream["۳. پایین‌دست: تراشه‌سازان و مصرف‌کنندگان نهایی"]
-direction TB
-FABLESS["طراحان بدون کارخانه (Fabless)<br/>• NVIDIA<br/>• Apple<br/>• Qualcomm<br/>• AMD<br/>• Broadcom • Marvell"]
-SYSTEMS["سیستم‌ها و ابری (Cloud & OEM)<br/>• Microsoft<br/>• Google<br/>• Meta<br/>• Cisco Systems"]
+subgraph S3["۳. ساخت و ریخته‌گری"]
+TSMC["TSMC"]
+Samsung["Samsung"]
+Intel["Intel"]
 end
 
-upstream ==> midstream
-midstream ==> downstream
+subgraph S4["۴. بسته‌بندی و حافظه"]
+ASE["ASE Group"]
+SKHynix["SK Hynix"]
+Micron["Micron"]
+end
+
+subgraph S5["۵. طراحان بدون کارخانه (Fabless)"]
+NVDA["NVIDIA"]
+AAPL["Apple"]
+QCOM["Qualcomm"]
+AMD["AMD"]
+AVGO["Broadcom"]
+end
+
+subgraph S6["۶. مشتریان نهایی و ابری"]
+MSFT["Microsoft"]
+GOOGL["Google"]
+META["Meta"]
+CSCO["Cisco"]
+end
+
+%% روابط بالادست به تولید
+ASML --> TSMC
+AMAT --> TSMC
+LRCX --> TSMC
+ShinEtsu --> TSMC
+ASML --> Samsung
+ASML --> Intel
+
+%% ابزارها به طراحان
+ARM --> NVDA
+ARM --> AAPL
+ARM --> QCOM
+SNPS --> NVDA
+CDNS --> NVDA
+
+%% تولید و حافظه به طراحان
+TSMC --> NVDA
+TSMC --> AAPL
+TSMC --> AMD
+TSMC --> QCOM
+TSMC --> AVGO
+SKHynix --> NVDA
+Micron --> NVDA
+ASE --> TSMC
+
+%% طراحان به سیستم‌ها
+NVDA --> MSFT
+NVDA --> GOOGL
+NVDA --> META
+AVGO --> CSCO
