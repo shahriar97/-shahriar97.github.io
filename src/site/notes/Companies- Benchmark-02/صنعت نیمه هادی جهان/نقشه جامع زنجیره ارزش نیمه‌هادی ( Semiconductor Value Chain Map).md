@@ -5,86 +5,26 @@
 
 # نقشه جامع زنجیره ارزش نیمه‌هادی
 ```mermaid
-%%{init: {'theme': 'base', 'themeVariables': { 'fontSize': '16px', 'primaryColor': '#ffffff', 'primaryBorderColor': '#2563eb', 'primaryTextColor': '#0f172a', 'lineColor': '#475569', 'clusterBkg': '#f1f5f9', 'clusterBorder': '#cbd5e1'}}}%%
+%%{init: {'theme': 'dark', 'themeVariables': { 'fontSize': '14px', 'primaryColor': '#1e293b', 'primaryTextColor': '#f8fafc', 'primaryBorderColor': '#38bdf8', 'lineColor': '#94a3b8', 'clusterBkg': '#0f172a', 'clusterBorder': '#334155'}}}%%
 graph LR
-subgraph IP_EDA["مالکیت فکری و نرم‌افزار"]
-ARM["Arm Holdings"]
-SNPS["Synopsys"]
-CDNS["Cadence"]
+subgraph upstream["۱. بالادست: ابزار، تجهیزات و مواد"]
+direction TB
+IP["طراحی و IP<br/>• Arm Holdings<br/>• Synopsys<br/>• Cadence"]
+EQ["تجهیزات و لیتوگرافی<br/>• ASML<br/>• Applied Materials<br/>• Lam Research<br/>• KLA • Tokyo Electron"]
+MAT["مواد خام و ویفر<br/>• Shin-Etsu<br/>• SUMCO"]
 end
 
-subgraph Equipment["تجهیزات و لیتوگرافی"]
-ASML["ASML"]
-AMAT["Applied Materials"]
-LRCX["Lam Research"]
-KLAC["KLA"]
-TEL["Tokyo Electron"]
+subgraph midstream["۲. میان‌دست: ساخت و بسته‌بندی"]
+direction TB
+FOUNDRY["ریخته‌گری (Foundry)<br/>• TSMC<br/>• Samsung Foundry<br/>• Intel Foundry"]
+PKG["بسته‌بندی و حافظه<br/>• ASE Group<br/>• SK Hynix<br/>• Micron"]
 end
 
-subgraph Materials["مواد اولیه و شیمیایی"]
-ShinEtsu["Shin-Etsu"]
-SUMCO["SUMCO"]
+subgraph downstream["۳. پایین‌دست: تراشه‌سازان و مصرف‌کنندگان نهایی"]
+direction TB
+FABLESS["طراحان بدون کارخانه (Fabless)<br/>• NVIDIA<br/>• Apple<br/>• Qualcomm<br/>• AMD<br/>• Broadcom • Marvell"]
+SYSTEMS["سیستم‌ها و ابری (Cloud & OEM)<br/>• Microsoft<br/>• Google<br/>• Meta<br/>• Cisco Systems"]
 end
 
-subgraph Manufacturing["تولید و ریخته‌گری"]
-TSMC["TSMC"]
-Samsung["Samsung Foundry"]
-Intel["Intel Foundry"]
-end
-
-subgraph Packaging["بسته‌بندی و حافظه"]
-ASE["ASE Group"]
-SKHynix["SK Hynix"]
-Micron["Micron"]
-end
-
-subgraph Fabless["طراحی و فابلس"]
-NVDA["NVIDIA"]
-QCOM["Qualcomm"]
-AVGO["Broadcom"]
-AMD["AMD"]
-MRVL["Marvell"]
-AAPL["Apple"]
-end
-
-subgraph Systems["سیستم‌ها و ابری"]
-MSFT["Microsoft"]
-GOOGL["Google"]
-META["Meta"]
-CSCO["Cisco Systems"]
-end
-
-ASML --> TSMC
-ASML --> Samsung
-ASML --> Intel
-AMAT --> TSMC
-LRCX --> TSMC
-TEL --> TSMC
-KLAC --> TSMC
-
-ShinEtsu --> TSMC
-SUMCO --> TSMC
-
-SNPS --> Fabless
-CDNS --> Fabless
-ARM --> NVDA
-ARM --> QCOM
-ARM --> AAPL
-ARM --> MRVL
-
-TSMC --> NVDA
-TSMC --> AMD
-TSMC --> AAPL
-TSMC --> QCOM
-TSMC --> AVGO
-TSMC --> MRVL
-
-SKHynix --> NVDA
-Micron --> NVDA
-ASE --> TSMC
-
-NVDA --> MSFT
-NVDA --> GOOGL
-NVDA --> META
-AVGO --> CSCO
-MRVL --> CSCO
+upstream ==> midstream
+midstream ==> downstream
