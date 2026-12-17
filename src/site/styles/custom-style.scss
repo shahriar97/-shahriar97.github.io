@@ -49,36 +49,15 @@ body, .markdown-rendered {
     font-weight: 600;
     color: #58a6ff !important;
 }
-/* Mermaid container */
-.markdown-rendered .mermaid {
-  max-width: 100%;
-  overflow-x: auto;
+/* Force Dark Mode on all Mermaid renders */
+.mermaid,
+div[class*="mermaid"],
+svg[id^="mermaid"] {
+  filter: invert(0.88) hue-rotate(180deg) contrast(1.1) brightness(0.95) !important;
+  background-color: transparent !important;
   border-radius: 12px;
-  padding: 16px;
+  padding: 12px;
 }
-
-/* Dark Mermaid colors */
-.markdown-rendered .mermaid svg {
-  background-color: #0d1117;
-}
-
-.markdown-rendered .mermaid .cluster rect {
-  fill: #172033 !important;
-  stroke: #4f7cff !important;
-}
-
-.markdown-rendered .mermaid .node rect,
-.markdown-rendered .mermaid .node polygon {
-  fill: #1f2937 !important;
-  stroke: #64748b !important;
-}
-
-.markdown-rendered .mermaid text,
-.markdown-rendered .mermaid .label {
-  fill: #f8fafc !important;
-  color: #f8fafc !important;
-}
-
 .markdown-rendered .mermaid .edgePath path {
   stroke: #cbd5e1 !important;
 }
