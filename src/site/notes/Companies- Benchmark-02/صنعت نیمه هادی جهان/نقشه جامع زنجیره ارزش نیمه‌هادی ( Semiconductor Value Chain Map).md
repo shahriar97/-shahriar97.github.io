@@ -1,55 +1,90 @@
 ---
-{"dg-publish":true,"permalink":"/companies-benchmark-02/snet-nymh-hady-jhan/nqshh-jame-znjyrh-arzsh-nymh-hady-semiconductor-value-chain-map/","tags":["Benchmark","Overview","Semiconductor"],"dgShowLocalGraph":true,"dg-note-properties":{"tags":["Benchmark","Overview","Semiconductor"]}}
+{"dg-publish":true,"permalink":"/companies-benchmark-02/snet-nymh-hady-jhan/nqshh-jame-znjyrh-arzsh-nymh-hady-semiconductor-value-chain-map/","dgShowLocalGraph":true,"dg-note-properties":{}}
 ---
 
 
-# نقشه جامع اکوسیستم و زنجیره تأمین نیمه‌هادی
-
-این صفحه نمای کلی وابستگی‌ها، مشتریان و لایه‌های مختلف صنعت نیمه‌هادی را نشان می‌دهد.
-
----
-
-## ۱. نمودار خوشه‌ای روابط و وابستگی‌ها (Ecosystem Flowchart)
+# نقشه جامع زنجیره ارزش نیمه‌هادی
 ```mermaid
-flowchart TD
-%% لایه مالکیت فکری و ابزار
-subgraph IP_EDA [مالکیت فکری و معماری]
-ARM["[[Arm Holdings]]"]
+%%{init: {"theme":"base","themeVariables":{"background":"#ffffff","primaryColor":"#eaf2ff","primaryTextColor":"#1f2937","primaryBorderColor":"#64748b","lineColor":"#64748b","clusterBkg":"#f8fafc","clusterBorder":"#94a3b8"}}}%%
+graph TD
+subgraph IP_EDA["مالکیت فکری و ابزار طراحی"]
+ARM["Arm Holdings"]
+SNPS["Synopsys"]
+CDNS["Cadence"]
 end
 
-%% لایه تجهیزات و مواد اولیه
-subgraph Equipment [تجهیزات و لیتوگرافی]
-ASML["[[ASML]]"]
+subgraph Equipment["تجهیزات و لیتوگرافی"]
+ASML["ASML"]
+AMAT["Applied Materials"]
+LRCX["Lam Research"]
+KLAC["KLA"]
+TEL["Tokyo Electron"]
 end
 
-%% لایه تولید و ریخته‌گری (Foundry)
-subgraph Foundry [تولید تراشه / فاندری]
-TSMC["[[TSMC]]"]
+subgraph Materials["مواد اولیه و ویفر"]
+ShinEtsu["Shin-Etsu"]
+SUMCO["SUMCO"]
 end
 
-%% لایه طراحی بدون کارخانه (Fabless)
-subgraph Fabless [طراحان بدون کارخانه]
-NVDA["[[NVIDIA]]"]
-QCOM["[[Qualcomm]]"]
-AVGO["[[Broadcom]]"]
-MRVL["[[Marvell Technology]]"]
+subgraph Manufacturing["تولید و ریخته‌گری"]
+TSMC["TSMC"]
+Samsung["Samsung Foundry"]
+Intel["Intel Foundry"]
 end
 
-%% لایه سیستم و تجهیزات نهایی
-subgraph Systems [تجهیزات شبکه و دیتا سنتر]
-CSCO["[[Cisco Systems]]"]
+subgraph Packaging["بسته‌بندی پیشرفته و حافظه"]
+ASE["ASE Group"]
+SKHynix["SK Hynix"]
+Micron["Micron"]
 end
 
-%% جریان ارتباطات و وابستگی‌ها
-ASML -->|تأمین ماشین‌های EUV/DUV| TSMC
-ARM -->|لایسنس معماری پردازنده| NVDA
-ARM -->|لایسنس معماری پردازنده| QCOM
-ARM -->|لایسنس هسته‌ها| MRVL
+subgraph Fabless["طراحی و فابلس"]
+NVDA["NVIDIA"]
+QCOM["Qualcomm"]
+AVGO["Broadcom"]
+AMD["AMD"]
+MRVL["Marvell"]
+AAPL["Apple"]
+end
 
-TSMC -->|تولید ویفر و تراشه| NVDA
-TSMC -->|تولید ویفر| QCOM
-TSMC -->|تولید تراشه‌های ارتباطی| AVGO
-TSMC -->|تولید چیپ‌های سفارشی| MRVL
+subgraph Systems["سیستم و دیتاسنتر"]
+MSFT["Microsoft"]
+GOOGL["Google"]
+META["Meta"]
+CSCO["Cisco Systems"]
+end
 
-AVGO -->|تأمین چیپ‌های سوئیچینگ| CSCO
-MRVL -->|تأمین پردازنده‌های شبکه| CSCO
+ASML --> TSMC
+ASML --> Samsung
+ASML --> Intel
+AMAT --> TSMC
+LRCX --> TSMC
+TEL --> TSMC
+KLAC --> TSMC
+
+ShinEtsu --> TSMC
+SUMCO --> TSMC
+
+SNPS --> Fabless
+CDNS --> Fabless
+ARM --> NVDA
+ARM --> QCOM
+ARM --> AAPL
+ARM --> MRVL
+
+TSMC --> NVDA
+TSMC --> AMD
+TSMC --> AAPL
+TSMC --> QCOM
+TSMC --> AVGO
+TSMC --> MRVL
+
+SKHynix --> NVDA
+Micron --> NVDA
+ASE --> TSMC
+
+NVDA --> MSFT
+NVDA --> GOOGL
+NVDA --> META
+AVGO --> CSCO
+MRVL --> CSCO
