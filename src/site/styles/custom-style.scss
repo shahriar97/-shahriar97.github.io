@@ -49,3 +49,12 @@ body, .markdown-rendered {
     font-weight: 600;
     color: #58a6ff !important;
 }
+/* Dark Mermaid Fix */
+.mermaid {
+    background-color: #0d1117 !important;
+    border-radius: 12px;
+    padding: 16px;
+}
+.mermaid svg {
+    filter: invert(0.9) hue-rotate(180deg) contrast(1.1);
+}
