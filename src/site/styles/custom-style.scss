@@ -51,29 +51,27 @@ body, .markdown-rendered {
 }
 /* Force Dark Mode on all Mermaid renders */
 /* بهبود اندازه، خوانایی و بزرگ‌نمایی نمودار Mermaid */
-/* Mermaid: خوانا، بدون بریدگی و با رنگ‌های تیره */
-.markdown-rendered .mermaid {
-  width: 100%;
-  max-width: 100%;
-  overflow-x: auto;
-  margin: 1.5rem 0;
-  padding: 16px;
-  box-sizing: border-box;
-  border-radius: 14px;
-  background: #1f2430;
+/* استایل یکدست، مدرن و کاملاً دارک برای نمودار */
+.markdown-rendered .mermaid,
+.mermaid {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin: 2rem 0 !important;
+  padding: 20px !important;
+  box-sizing: border-box !important;
+  border-radius: 16px !important;
+  background-color: #171b26 !important; /* پس‌زمینه تیره هماهنگ با سایت به جای سفید */
+  border: 1px solid rgba(255, 255, 255, 0.1) !important;
+  overflow-x: auto !important;
 }
 
-/* نمودار را بزرگ‌تر از کادر نکن؛ فقط تا عرض فضای محتوا نمایش بده */
-.markdown-rendered .mermaid svg {
-  display: block;
-  width: 100%;
-  max-width: 100%;
-  height: auto;
-  min-width: 0;
-  margin: 0 auto;
-
-  /* فیلتر invert را عمداً حذف کرده‌ایم؛ چون رنگ‌های Mermaid را وارونه می‌کند */
+.markdown-rendered .mermaid svg,
+.mermaid svg {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin: 0 auto !important;
+  background: transparent !important;
   filter: none !important;
 }
-
-
