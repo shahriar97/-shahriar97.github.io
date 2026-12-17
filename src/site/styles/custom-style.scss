@@ -50,15 +50,30 @@ body, .markdown-rendered {
     color: #58a6ff !important;
 }
 /* Force Dark Mode on all Mermaid renders */
+/* بهبود اندازه، خوانایی و بزرگ‌نمایی نمودار Mermaid */
 .mermaid,
-div[class*="mermaid"],
+div[class*="mermaid"] {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  overflow-x: auto !important; /* اضافه شدن اسکرول نرم افقی در صورت نیاز */
+  padding: 20px 10px !important;
+  margin: 25px 0 !important;
+  background-color: rgba(13, 17, 23, 0.4) !important;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.mermaid svg,
+div[class*="mermaid"] svg,
 svg[id^="mermaid"] {
+  width: 100% !important;
+  min-width: 950px !important; /* مانع فشرده و ریز شدن جعبه‌ها می‌شود */
+  height: auto !important;
+  max-width: none !important;
   filter: invert(0.88) hue-rotate(180deg) contrast(1.1) brightness(0.95) !important;
-  background-color: transparent !important;
-  border-radius: 12px;
-  padding: 12px;
 }
-.markdown-rendered .mermaid .edgePath path {
-  stroke: #cbd5e1 !important;
-}
+
 
