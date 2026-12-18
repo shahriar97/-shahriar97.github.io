@@ -96,13 +96,14 @@ style S6 fill:#172033,stroke:#3b82f6,stroke-width:1.5px,color:#93c5fd
 ```
 
 
-| لایه زنجیره ارزش                 | شرکت‌های شاخص                           | نقش در اکوسیستم                               | وابستگی کلیدی                                 |
-| -------------------------------- | --------------------------------------- | --------------------------------------------- | --------------------------------------------- |
-| ۱. مالکیت فکری و EDA             | Arm, Synopsys, Cadence                  | طراحی معماری پایه و ابزارهای شبیه‌سازی مدارها | بنیاد طراحی برای شرکت‌های Fabless             |
-| ۲. تجهیزات و مواد خام            | ASML, Applied Materials, Lam, Shin-Etsu | انحصار لیتوگرافی پیشرفته EUV و تأمین ویفر     | گلوگاه اصلی ریخته‌گری‌ها (Foundry)            |
-| ۳. ریخته‌گری و ساخت (Foundry)    | TSMC, Samsung Foundry, Intel Foundry    | تولید فیزیکی ویفرها با لیتوگرافی‌های پیشرفته  | وابسته به تجهیزات ASML؛ بازوی تولید Fablessها |
-| ۴. حافظه و بسته‌بندی پیشرفته     | SK Hynix, Micron, ASE Group             | تأمین حافظه‌های HBM و بسته‌بندی پیشرفته CoWoS | گلوگاه نهایی‌سازی چیپ‌های هوش مصنوعی          |
-| ۵. طراحان بدون کارخانه (Fabless) | NVIDIA, Apple, AMD, Qualcomm, Broadcom  | مهندسی پردازنده‌های AI، موبایل و شبکه         | وابستگی کامل به TSMC و معماری Arm             |
-| ۶. مشتریان نهایی زیرساخت         | Microsoft, Google, Meta, Cisco          | خریداران کلاسترهای هوش مصنوعی و مراکز داده    | وابسته به حجم عرضه انویدیا و برودکام          |
+| لایه زنجیره ارزش | شرکت‌های شاخص | نقش در اکوسیستم | وابستگی کلیدی |
+| --- | --- | --- | --- |
+| ۱. مالکیت فکری و EDA | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/مالکیت فکری( Semiconductor IP)/Arm Holdings\|Arm]], [[Synopsys\|Synopsys]], [[Cadence\|Cadence]] | طراحی معماری پایه و ابزارهای شبیه‌سازی مدارها | بنیاد طراحی برای شرکت‌های Fabless |
+| ۲. تجهیزات و مواد خام | [[ASML\|ASML]], [[Applied Materials\|Applied Materials]], [[Lam Research\|Lam Research]], [[Shin-Etsu\|Shin-Etsu]] | انحصار لیتوگرافی پیشرفته EUV و تأمین ویفر | گلوگاه اصلی ریخته‌گری‌ها (Foundry) |
+| ۳. ریخته‌گری و ساخت (Foundry) | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]], [[Samsung Electronics\|Samsung Foundry]], [[Intel\|Intel]] | تولید فیزیکی ویفرها با لیتوگرافی‌های پیشرفته | وابسته به تجهیزات ASML؛ بازوی تولید Fablessها |
+| ۴. حافظه و بسته‌بندی پیشرفته | [[SK Hynix\|SK Hynix]], [[Micron\|Micron]], [[ASE Group\|ASE Group]] | تأمین حافظه‌های HBM و بسته‌بندی پیشرفته CoWoS | گلوگاه نهایی‌سازی چیپ‌های هوش مصنوعی |
+| ۵. طراحان بدون کارخانه (Fabless) | [[NVIDIA\|NVIDIA]], [[Apple\|Apple]], [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]], [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]], [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Broadcom\|Broadcom]] | مهندسی پردازنده‌های AI، موبایل و شبکه | وابستگی کامل به TSMC و معماری Arm |
+| ۶. مشتریان نهایی زیرساخت | [[Microsoft\|Microsoft]], [[Google\|Google]], [[Meta\|Meta]], [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Cisco Systems\|Cisco Systems]] | خریداران کلاسترهای هوش مصنوعی و مراکز داده | وابسته به حجم عرضه انویدیا و برودکام |
+
 
 
