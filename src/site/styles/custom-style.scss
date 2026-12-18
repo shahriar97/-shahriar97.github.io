@@ -1,11 +1,11 @@
-body {
-    // فونت و راست‌چین برای متون فارسی
+/* فونت خوانا و راست‌چین برای متن‌های فارسی */
+body, .markdown-rendered {
     direction: rtl;
     text-align: right;
     line-height: 1.8;
 }
 
-/* کارت‌های مرتب برای لیست‌ها */
+/* زیباتر کردن لیست شرکت‌ها به شکل کارت‌های مدرن */
 .markdown-rendered ul {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -37,7 +37,7 @@ body {
     color: #58a6ff !important;
 }
 
-/* استایل دارک و بهینه‌سازی نمودار Mermaid */
+/* استایل یکدست، مدرن و کاملاً دارک برای نمودار */
 .markdown-rendered .mermaid,
 .mermaid {
     width: 100% !important;
