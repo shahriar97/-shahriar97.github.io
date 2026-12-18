@@ -107,7 +107,7 @@ style S6 fill:#172033,stroke:#3b82f6,stroke-width:1.5px,color:#93c5fd
 
 ### صفحات مرتبط با اکوسیستم:
 [[Companies- Benchmark-02/صنعت نیمه هادی جهان/مالکیت فکری( Semiconductor IP)/Arm Holdings\|Arm Holdings]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/تجهیزات ساخت نیمه هادی(SME- WFE)/ASML.md\|ASML]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/تجهیزات ساخت نیمه هادی(SME- WFE)/Applied Materials.md\|Applied Materials]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/ریخته گری(Foundry- تولید ویفر و ساخت فیزیکی تراشه)/TSMC\|TSMC]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/NVIDIA.md\|NVIDIA]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/تولید کنندگان یکپارچه(IDMs) -حافظه و .../SK Hynix.md\|SK Hynix]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/تولید کنندگان یکپارچه(IDMs) -حافظه و .../Intel.md\|Intel]] | [[Samsung Electronics\|Samsung]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Broadcom\|Broadcom]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Qualcomm\|Qualcomm]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/AMD\|AMD]] | [[Companies- Benchmark-02/صنعت نیمه هادی جهان/طراحی بدون کارخانه(Fabless- طراحان تراشه و معماری)/Cisco Systems\|Cisco Systems]] | [[Companies- Benchmark-02/صفحه اصلی بنچمارک\|صفحه اصلی بنچمارک]]
-
+.
 
 
 
