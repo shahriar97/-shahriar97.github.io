@@ -1,24 +1,11 @@
 body {
-    /***
-      ADD YOUR CUSTOM STYLING HERE. (INSIDE THE body {...} section.)
-      IT WILL TAKE PRECEDENCE OVER THE STYLING IN THE STYLE.CSS FILE.
-   ***/
-    //  background-color: white;
-    //  .content {
-    //   font-size: 14px;
-    //  }
-    //  h1 {
-    //   color: black;
-    //  }
-}
-/* فونت خوانا و راست‌چین برای متن‌های فارسی */
-body, .markdown-rendered {
+    // فونت و راست‌چین برای متون فارسی
     direction: rtl;
     text-align: right;
     line-height: 1.8;
 }
 
-/* زیباتر کردن لیست شرکت‌ها به شکل کارت‌های مدرن */
+/* کارت‌های مرتب برای لیست‌ها */
 .markdown-rendered ul {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -49,29 +36,28 @@ body, .markdown-rendered {
     font-weight: 600;
     color: #58a6ff !important;
 }
-/* Force Dark Mode on all Mermaid renders */
-/* بهبود اندازه، خوانایی و بزرگ‌نمایی نمودار Mermaid */
-/* استایل یکدست، مدرن و کاملاً دارک برای نمودار */
+
+/* استایل دارک و بهینه‌سازی نمودار Mermaid */
 .markdown-rendered .mermaid,
 .mermaid {
-  width: 100% !important;
-  max-width: 100% !important;
-  margin: 2rem 0 !important;
-  padding: 20px !important;
-  box-sizing: border-box !important;
-  border-radius: 16px !important;
-  background-color: #171b26 !important; /* پس‌زمینه تیره هماهنگ با سایت به جای سفید */
-  border: 1px solid rgba(255, 255, 255, 0.1) !important;
-  overflow-x: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 2rem 0 !important;
+    padding: 20px !important;
+    box-sizing: border-box !important;
+    border-radius: 16px !important;
+    background-color: #171b26 !important;
+    border: 1px solid rgba(255, 255, 255, 0.1) !important;
+    overflow-x: auto !important;
 }
 
 .markdown-rendered .mermaid svg,
 .mermaid svg {
-  display: block !important;
-  width: 100% !important;
-  max-width: 100% !important;
-  height: auto !important;
-  margin: 0 auto !important;
-  background: transparent !important;
-  filter: none !important;
+    display: block !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 0 auto !important;
+    background: transparent !important;
+    filter: none !important;
 }
