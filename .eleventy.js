@@ -907,6 +907,17 @@ module.exports = function(eleventyConfig) {
   userEleventySetup(eleventyConfig);
 
   return {
+      return {
+    pathPrefix: "/my-digital-garden-2/",
+    dir: {
+      input: "src/site",
+      includes: "_includes",
+      data: "_data",
+      output: "dist"
+    }
+  };
+};
+
     dir: {
       input: "src/site",
       output: "dist",
