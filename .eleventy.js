@@ -904,11 +904,9 @@ module.exports = function(eleventyConfig) {
 
   pluginLoader.applyEleventyHooks(eleventyConfig);
 
-  userEleventySetup(eleventyConfig);
+   userEleventySetup(eleventyConfig);
 
   return {
-      return {
-    pathPrefix: "/my-digital-garden-2/",
     dir: {
       input: "src/site",
       includes: "_includes",
@@ -918,14 +916,3 @@ module.exports = function(eleventyConfig) {
   };
 };
 
-    dir: {
-      input: "src/site",
-      output: "dist",
-      data: `_data`,
-    },
-    templateFormats: ["njk", "md", "11ty.js", "canvas"],
-    htmlTemplateEngine: "njk",
-    markdownTemplateEngine: false,
-    passthroughFileCopy: true,
-  };
-};
