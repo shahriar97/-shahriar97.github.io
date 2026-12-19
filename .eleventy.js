@@ -907,6 +907,7 @@ module.exports = function(eleventyConfig) {
    userEleventySetup(eleventyConfig);
 
   return {
+     pathPrefix: "/",
     dir: {
       input: "src/site",
       includes: "_includes",
