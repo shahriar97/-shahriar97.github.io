@@ -54,6 +54,7 @@ tags:
 
 ### ۳. موقعیت استراتژیک حافظه HBM
 رشد ارزش SK Hynix ($596B) و Micron ناشی از وابستگی مستقیم سرورهای AI به حافظه‌های با پهنای باند بالا (HBM) است. در عصر هوش مصنوعی، سرعت پردازنده بدون حافظه سریع عملاً بی‌فایده است؛ لذا ارزش بازار سازندگان حافظه نیز جهش کم‌سابقه‌ای را تجربه کرده است.
-![[semiconductor-market-cap-map.jpeg]]
+<img width="925" height="1363" alt="semiconductor-market-cap-map" src="https://github.com/user-attachments/assets/ef9e1a45-2563-4218-99a9-6704f8b39134" />
+
 
 
